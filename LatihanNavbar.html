@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>Latihan Navbar</title>
+<style>
+		.navbar {
+			position: flex;
+			width:100%
+			color: pink;
+			background-color: pink;
+			height: 70px;
+			display: flex;
+			top: 0;
+			box-sizing: border-box;
+			z-index: 1000;
+			align-items: center;
+			justify-content: space-between;
+		}
+		
+		.nav-links {
+			list-style: none;
+			display: flex;
+			gap: 25px;
+		}
+		
+		.nav-links li a {
+			color: black;
+			text-decoration: none;
+			font-size: 17pxA
+			transition: 0.3s;
+			margin-left: 10px;
+			
+			background-color: #ea7bac;
+			color: white;
+			padding: 10px 20px;
+			border-radius: 15%;
+		}
+		
+		.nav-links li a:hover {
+			background-color: white;
+			color: black;
+		}
+		#content {
+			padding: 80px 20px;
+			background: linear-gradient( 135deg, #e14389, #ed8eb8);
+			color: white;
+			box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+		}
+		
+		.logo {
+			color: white;
+			text-shadow: 0 0 7px #fff, 0 0 21px #ff00de;
+			margin-left: 10px;
+			font-size: 21px;
+			font-weight: bold;
+			background-color: purple;
+			border-radius: 70%
+		}
+</style>
+</head>
+<body>
+	<nav class="navbar">
+	<div class= "logo">
+		AFIFAH
+	</div>
+		<ul class="nav-links">
+		<li><a href="#">Beranda</a></li>
+		<li><a href="/profilku2">Profil</a></li>
+		<li><a href="#">Kontak</a></li>
+		<li><a href="#">Data Pengunjung</a></li>
+		</ul>
+	</nav>
+	<section id="content">
+		<h1>Selamat Datang!</h1>
+		<p>Semoga menikmati web saya...</p>
+	</section>
+</body>
+</html>
